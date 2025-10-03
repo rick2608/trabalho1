@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+    }
+
+
+    .caixa {
+        width: 70%;
+        background-color: rgba(0, 0, 0, 0.452);
+        padding: 15px;
+        display: flex; 
+        margin: 0%;
+        width: 80%;
+        border-radius: 20px;
+    }
+
+    #r {
+        font-family: "Caveat", cursive;
+        font-size: 40px;
+    }
+
+    #rodape {
+
+        font-family: "Caveat", cursive;
+        font-size: 40px;
+        background-color: rgba(0, 0, 0, 0.548);
+        margin: 0%;
+        width: 80%;
+        border-radius: 20px;
+    }
+
+    body,
+    html {
+        display: flex;
+        background-image: url(familia.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    p {
+        color: whitesmoke;
+    }
+
+    .home {
+        width: 90%;
+        height: 75%;
+    }
+
+    .box2 {
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+<body>
+
+
+    <div class="caixa">
+
+        <div style="width: 90%; height: 100%;" class="box1">
+            <p id="r"></p>
+        </div>
+
+        <div style="width: 10%; height: 100%;" class="box2">
+            <img src="" id="caguei" style="width: 100%;" onclick="window.location.href = '2.html'">
+        </div>
+
+    </div>
+
+
+    <script>
+
+
+
+        var texto = "Carlos é engenheiro elétrico de 23 anos que trabalha na empresa SIEEM, que é uma fabrica que fica na zona norte de São Paulo. Ele tem dois filhos e é casado com sua esposa que se chama Julia."
+        const caixa = document.getElementById("r");
+
+        let i = 0;
+
+
+
+        function escrever() {
+
+
+            if (i < texto.length) {
+                caixa.innerHTML += texto.charAt(i);
+                i++;
+                setTimeout(escrever, 50); // velocidade (ms) - ajuste como quiser
+                if (i == texto.length) document.getElementById("caguei").src = "button-arrow-right-1.png";
+            }
+        }
+
+        escrever();
+    </script>
+</body>
+
+</html>
